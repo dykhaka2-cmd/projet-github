@@ -1,0 +1,13 @@
+#Quelle est la différence entre Git et GitHub ?
+{Git : outil de gestion de versions installé sur l’ordinateur. Il permet de suivre les modifications d’un projet.
+GitHub : plateforme en ligne qui permet d’héberger et partager des projets Git et collaborer avec dautres }
+# À quoi sert la commande git init ?
+La commande git init permet d’initialiser un projet Git dans un dossier.
+# Quelle commande permet d’envoyer un projet sur GitHub ?
+git push origin main permet d’envoyer un projet sur GitHub  
+# Pourquoi utilise-t-on les branches ?
+{Tavailler sur de nouvelles fonctionnalités,
+éviter de modifier directement le projet principal,
+collaborer à plusieurs sans conflits.}
+# Quelle commande permet de voir l’historique des commits ?
+git log permet d'afficher l'historique des commits
